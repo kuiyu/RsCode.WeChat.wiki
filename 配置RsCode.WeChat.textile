@@ -10,8 +10,7 @@ services.AddWeChat();
 //使用中间件与微信通信
 app.UseWeChat();```
 
-http://yoursite.xx/weixin 微信公众号通信地址
-http://yoursite.xx/wxmp   微信小程序通信地址
+
 
 
 配置微信参数
@@ -37,3 +36,5 @@ http://yoursite.xx/wxmp   微信小程序通信地址
 
 `````
 
+http://yoursite.xx/weixin 微信公众号通信地址  默认使用第一个配置
+http://yoursite.xx/wxmp   微信小程序通信地址  默认使用第一个配置
