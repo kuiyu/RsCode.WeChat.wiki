@@ -16,6 +16,7 @@ http://yoursite.xx/wxmp   微信小程序通信地址
 
 配置微信参数
 `````
+
 "Tencent": {
     "WeChat": {
       "AppId": "公众号appid",
