@@ -17,7 +17,7 @@ app.UseWeChat();
 
 
 配置
-````
+```
 "Tencent": {
     "WeChat": [{
       "AppId": "公众号或小程序appid",
@@ -26,7 +26,7 @@ app.UseWeChat();
       "EncodingAESKey": "公众号或小程序aeskey"
     }]    
   }
-````
+```
 
 http://yoursite/weixin 微信公众号通信地址 
 http://yoursite/wxmp   微信小程序通信地址 
