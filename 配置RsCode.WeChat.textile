@@ -12,8 +12,12 @@ services.AddWeChat(options => {
 //使用中间件与微信通信
 app.UseWeChat();
 ```
-
-
+3.注入IWeChatClient
+```
+IWeChatClient wechat;
+wechat.UseAppId('appid');
+wechat.SendAsync<Code2SessionResponse>(new Code2SessionRequest('appid','appsecret',code);
+```
 
 
 配置
