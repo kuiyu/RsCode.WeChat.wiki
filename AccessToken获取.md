@@ -1,5 +1,5 @@
 注入IWeChatClient ,调用UseAppId("your appid")
-```
+```csharp
 public class Demo
 {
     WeChatOptions WeChatOptions;
