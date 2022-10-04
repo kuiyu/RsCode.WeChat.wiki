@@ -1,1 +1,1 @@
-[RsCode](https://github.com/kuiyu/RsCode)
+[RsCode.WeChat文档](https://rscode.cn/wx/readme.html)  [RsCode文档](https://rscode.cn)
