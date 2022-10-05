@@ -17,7 +17,7 @@ RsCode.WeChat 是河南软商网络科技有限公司开发微信SDK，使用.ne
 
 ##  当前版本
 
-- 正式发布: [![RsCode.WeChat](https://img.shields.io/nuget/v/RsCode.svg?color=red&style=flat-square)](https://www.nuget.org/packages/RsCode.WeChat/)
+- 正式发布: [![RsCode.WeChat](https://img.shields.io/nuget/v/RsCode.WeChat.svg?color=red&style=flat-square)](https://www.nuget.org/packages/RsCode.WeChat/)
 
 ## 使用步骤
 
